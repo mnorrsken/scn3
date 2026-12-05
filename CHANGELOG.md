@@ -1,5 +1,11 @@
 # Changelog
 
+## [0.9.8] - 2026-12-05
+
+### Changed
+
+- Updated dependencies: vite 8.3.8 to 8.4.0 and vitest 5.1.1 to 5.1.2. No change in behavior.
+
 ## [0.9.7] - 2026-11-22
 
 ### Added
