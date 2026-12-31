@@ -2,7 +2,7 @@ PKG     := github.com/mnorrsken/scn3
 VERSION := $(shell git describe --tags --always --dirty)
 COMMIT  := $(shell git rev-parse --short HEAD)
 LDFLAGS := -s -w -X $(PKG)/internal/version.Version=$(VERSION) -X $(PKG)/internal/version.Commit=$(COMMIT)
-WAILS   := go run github.com/wailsapp/wails/v2/cmd/wails@v2.17.1
+WAILS   := go run github.com/wailsapp/wails/v2/cmd/wails@v2.17.3
 
 UNAME := $(shell uname -s)
 ifeq ($(UNAME),Linux)

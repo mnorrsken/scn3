@@ -8,7 +8,7 @@ permissions:
   contents: read
 
 env:
-  WAILS: go run github.com/wailsapp/wails/v2/cmd/wails@v2.17.1
+  WAILS: go run github.com/wailsapp/wails/v2/cmd/wails@v2.17.3
 
 jobs:
   test:

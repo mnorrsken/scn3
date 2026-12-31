@@ -83,7 +83,7 @@ jobs:
         run: |
           choco install nsis -y
           "C:\Program Files (x86)\NSIS" | Out-File -Append -Encoding utf8 $env:GITHUB_PATH
-      - run: go run github.com/wailsapp/wails/v2/cmd/wails@v2.17.1 build -skipbindings ${{ matrix.tags }} ${{ matrix.flags }}
+      - run: go run github.com/wailsapp/wails/v2/cmd/wails@v2.17.3 build -skipbindings ${{ matrix.tags }} ${{ matrix.flags }}
       - name: Check the installer exists
         if: runner.os == 'Windows'
         shell: bash
