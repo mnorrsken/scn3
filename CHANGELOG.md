@@ -1,5 +1,11 @@
 # Changelog
 
+## [0.9.9] - 2026-12-31
+
+### Changed
+
+- Updated dependencies: wails 2.17.1 to 2.17.3, golang.org/x/sys 0.50.0 to 0.51.0, vite 8.4.0 to 8.4.4, typescript 7.0.2 to 7.1.2 and golangci-lint-action 9.3.0 to 10.0.0 (CI only).
+
 ## [0.9.8] - 2026-12-05
 
 ### Changed
