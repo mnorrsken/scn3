@@ -6,7 +6,7 @@ toolchain go1.27.4
 
 require (
 	github.com/go-ole/go-ole v1.3.0
-	github.com/wailsapp/wails/v2 v2.17.2
+	github.com/wailsapp/wails/v2 v2.17.3
 	golang.org/x/sys v0.51.0
 )
 
